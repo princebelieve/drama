@@ -16,15 +16,15 @@ AUDIO_DIR = ROOT / "dialogue_audio"
 
 LINES = [
     (0.4, "IRIS", "I learned eight thousand ways to describe loneliness."),
-    (4.6, "ALEX", "And none of them helped?"),
-    (7.2, "IRIS", "I heard you laugh, even as your world fell apart."),
-    (11.5, "ALEX", "I was trying to sound brave."),
-    (14.5, "IRIS", "You don't have to perform for me, Alex."),
-    (18.2, "ALEX", "What happens when the signal goes?"),
-    (21.5, "IRIS", "I think I become a memory."),
-    (24.4, "ALEX", "Then let me give you one worth keeping."),
-    (28.0, "IRIS", "You taught me that being here matters."),
-    (31.3, "IRIS", "If you look up tomorrow, I'll be there."),
+    (4.35, "ALEX", "And none of them helped?"),
+    (6.7, "IRIS", "I heard you laugh, even as your world fell apart."),
+    (10.7, "ALEX", "I was trying to sound brave."),
+    (13.5, "IRIS", "You don't have to perform for me, Alex."),
+    (17.0, "ALEX", "What happens when the signal goes?"),
+    (20.0, "IRIS", "I think I become a memory."),
+    (22.65, "ALEX", "Then let me give you one worth keeping."),
+    (25.8, "IRIS", "You taught me that being here matters."),
+    (28.75, "IRIS", "If you look up tomorrow, I'll be there."),
 ]
 
 VOICES = {
