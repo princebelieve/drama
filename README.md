@@ -28,6 +28,12 @@ python -m pip install -r requirements.txt
 
 `render_dialogue_film.py` makes the spoken cut from that film, `dialogue.vtt`, and the ten MP3 files in `dialogue_audio/`. If a dialogue MP3 is missing, the script regenerates the dialogue with Edge neural voices, which requires an internet connection.
 
+## Render lip-sync in Colab
+
+Open [`colab_lipsync.ipynb`](https://colab.research.google.com/github/princebelieve/drama/blob/main/colab_lipsync.ipynb), choose a GPU runtime when one is available, then run the cells from top to bottom. The notebook downloads SadTalker into the temporary Colab VM, animates both character portraits from their timed dialogue tracks, and downloads `love-drama-talking.mp4`.
+
+This uses Colab's free notebook compute when available, not Google AI API credits. Colab may limit or withhold a free GPU, and the first run downloads about 1 GB of model files. The notebook uses SadTalker's 256px model and creates a two-panel video call over the existing cinematic cut.
+
 ## Project files
 
 - `index.html`, `movie.css`: film page
@@ -36,3 +42,4 @@ python -m pip install -r requirements.txt
 - `love-drama-dialogue.mp4`: finished spoken cut
 - `make_film.py`, `render_dialogue_film.py`: render scripts
 - `love-drama-cinematic.mp4`, `love-drama.mp4`: earlier cuts
+- `colab_lipsync.ipynb`: free-GPU talking-face render workflow
