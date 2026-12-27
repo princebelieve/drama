@@ -1,0 +1,8 @@
+.venv/
+**/.venv/
+tools/
+__pycache__/
+*.py[cod]
+_film-score.wav
+_ambient.wav
+*.part
