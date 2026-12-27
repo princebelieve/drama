@@ -34,6 +34,8 @@ Open [`colab_lipsync.ipynb`](https://colab.research.google.com/github/princebeli
 
 This uses Colab's free notebook compute when available, not Google AI API credits. Colab may limit or withhold a free GPU, and the first run downloads about 1 GB of model files. The notebook uses SadTalker's 256px model and creates a two-panel video call over the existing cinematic cut.
 
+If the GitHub-to-Colab link cannot access a private repository, use Colab's **Upload notebook** button to open this file, then upload the repository ZIP when the first project-clone cell asks for it.
+
 ## Project files
 
 - `index.html`, `movie.css`: film page
